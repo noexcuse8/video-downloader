@@ -1,0 +1,74 @@
+/* Оформление окна. Язык похож на CSS: кого красим { чем красим } */
+* { font-size: 14px; color: #f2f3f7; }
+#root, #page, QScrollArea { background: #0d1017; border: none; }
+#sidebar { background: #10141d; border-right: 1px solid #222836; }
+QLabel { background: transparent; }
+#appName { font-size: 16px; font-weight: 600; }
+#h1 { font-size: 27px; font-weight: 700; }
+#title { font-size: 18px; font-weight: 600; }
+#cardName { font-size: 15px; font-weight: 600; }
+#muted { color: #9aa1b2; }
+#error { color: #ff8a7a; }
+
+#splashText { font-size: 13px; color: #3a3a40; }
+#splashLink { font-size: 17px; font-weight: 700; color: #d10000; }
+
+#nav { text-align: left; padding: 12px 14px; border: none; border-left: 3px solid transparent;
+       border-radius: 8px; background: transparent; }
+#nav:hover { background: #1a202c; }
+#nav:checked { background: #3a2316; border-left: 3px solid #ff7a1a; }
+
+#lang { background: transparent; border: 1px solid #343c4d; border-radius: 8px; padding: 7px 4px; color: #9aa1b2; }
+#lang:hover { background: #1a202c; }
+#lang:checked { background: #3a2316; border-color: #ff7a1a; color: #f2f3f7; }
+
+QLineEdit, QComboBox { background: #141924; border: 1px solid #343c4d; border-radius: 9px; padding: 11px 12px;
+       selection-background-color: #c2520a; selection-color: white; }
+QLineEdit:focus, QComboBox:focus { border-color: #ff7a1a; }
+QComboBox { padding: 7px 10px; }
+QComboBox::drop-down { border: none; width: 26px; }
+QComboBox::down-arrow { image: url("arrow.png"); width: 12px; height: 12px; }
+QComboBox QAbstractItemView { background: #141924; border: 1px solid #343c4d; selection-background-color: #5a3015; }
+
+#primary { background: #c94f06; border: 1px solid #ff7a1a; border-radius: 9px; padding: 12px 24px; font-weight: 600; }
+#primary:hover { background: #dd5a0b; }
+#primary:pressed { background: #a94205; }
+#primary:disabled { background: #2a2f3b; border-color: #2a2f3b; color: #8b91a0; }
+#plain { background: #1a202c; border: 1px solid #343c4d; border-radius: 9px; padding: 11px 16px; }
+#plain:hover { background: #242c3b; }
+#tool { background: #1a202c; border: 1px solid #343c4d; border-radius: 8px; padding: 8px 12px; }
+#tool:hover { background: #242c3b; }
+#tool:checked { background: #3a2316; border-color: #ff7a1a; }
+#tool:disabled { color: #565e70; background: #141924; }
+#tiny { background: transparent; border: 1px solid #343c4d; border-radius: 6px; padding: 3px 8px; font-size: 12px; }
+#tiny:hover { background: #242c3b; }
+#small { background: #161c28; border: 1px solid #262e3d; border-radius: 8px; }
+#tinyText { font-size: 12px; color: #9aa1b2; }
+#times { font-size: 15px; font-weight: 600; }
+#cover { background: #05070b; border-radius: 6px; }
+#dialog { background: #121722; }
+QCheckBox { spacing: 8px; }
+QCheckBox:disabled { color: #565e70; }
+QCheckBox::indicator { width: 14px; height: 14px; border-radius: 4px; border: 2px solid #687084; }
+QCheckBox::indicator:checked { border-color: #ff7a1a; background: #ff7a1a; }
+QCheckBox::indicator:checked:disabled { border-color: #6b4326; background: #6b4326; }
+#plain:focus, #primary:focus, #nav:focus, #lang:focus { border-color: #ffb27a; }
+
+#panel { background: #121722; border: 1px solid #222836; border-radius: 12px; }
+#card { background: #161c28; border: 1px solid #262e3d; border-radius: 10px; }
+
+QRadioButton { padding: 8px 10px; border: 1px solid transparent; border-radius: 7px; spacing: 10px; }
+QRadioButton:hover { background: #1e2635; }
+QRadioButton:checked { background: #3a2316; border-color: #ff7a1a; }
+QRadioButton:focus { border-color: #ffb27a; }
+QRadioButton:disabled { color: #6d7486; }
+QRadioButton::indicator { width: 12px; height: 12px; border-radius: 8px; border: 2px solid #687084; }
+QRadioButton::indicator:checked { border-color: #ff7a1a; background: #ff7a1a; }
+
+QProgressBar { background: #232a38; border: none; border-radius: 4px; max-height: 8px; min-height: 8px; }
+QProgressBar::chunk { background: #ff7a1a; border-radius: 4px; }
+QScrollBar:vertical { background: transparent; width: 10px; }
+QScrollBar::handle:vertical { background: #343c4d; border-radius: 5px; min-height: 30px; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; }
+QScrollBar:horizontal { background: transparent; height: 10px; }
+QScrollBar::handle:horizontal { background: #343c4d; border-radius: 5px; min-width: 30px; }

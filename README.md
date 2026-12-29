@@ -48,6 +48,18 @@ Requires macOS 14 or later and an Apple Silicon Mac. FFmpeg and Deno are bundled
 
 The release is signed with an Apple Developer ID and notarized by Apple. The published DMG has been verified with Gatekeeper.
 
+## Build from source
+
+The complete Python/PySide6 source is included in this repository under the MIT license. To build on an Apple Silicon Mac with macOS 14+ and Python 3.10 or newer:
+
+```sh
+git clone https://github.com/noexcuse8/video-downloader.git
+cd video-downloader
+bash build_mac.sh
+```
+
+The script packages the application and creates `dist/Video Downloader.dmg`. See the [build guide](docs/build.md) for prerequisites, running from source, the smoke test and pinned release dependencies.
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |
@@ -66,7 +78,7 @@ Video Downloader è pensato per chi inizia a creare video e vuole ottenere subit
 
 ## Licenze open source / Open-source licenses
 
-Video Downloader includes the following open-source components. Their license terms and source code are available below.
+The original Video Downloader source code is licensed under the [MIT License](LICENSE). Bundled third-party components retain their respective licenses. Their license terms and source code are available below.
 
 | Component | License | Source |
 | --- | --- | --- |

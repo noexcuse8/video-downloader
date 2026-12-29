@@ -1,0 +1,29 @@
+# Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS build output
+build/
+dist/
+*.dmg
+*.app/
+.DS_Store
+
+# Local credentials and settings
+.env
+.env.*
+*.p12
+*.pfx
+*.p8
+*.key
+*.certSigningRequest
+
+# Local backups and media
+backup-*/
+*.mp4
+*.mov
+*.m4a
+*.mp3
